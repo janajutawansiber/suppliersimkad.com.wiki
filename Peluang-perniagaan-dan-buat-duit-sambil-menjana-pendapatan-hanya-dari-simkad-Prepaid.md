@@ -1,0 +1,5 @@
+[peluang perniagaan](http://directme.groovemongoose.com/1-Peluang-Perniagaan-Dengan-Simkad-Tune-Talk-17b83.html)
+[menjana pendapatan](http://buzzorder.c-cc.co/1-Peluang-Perniagaan-Dengan-Simkad-Tune-Talk-827b5.html)
+[bisnes internet](http://lakewoodlaboratory.itsaboutseo.com/1-Peluang-Perniagaan-Dengan-Simkad-Tune-Talk-79c54.html)
+[perniagaan internet](http://browserlab.groovemongoose.com/1-Peluang-Perniagaan-Dengan-Simkad-Tune-Talk-f4ae0.html)
+[bisnes online](http://innocent.publizhare.com/1-Peluang-Perniagaan-Dengan-Simkad-Tune-Talk-45b9d.html)
